@@ -25,30 +25,57 @@
 <a class="skip" href="#main">跳到主要內容</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="../../zh-tw/"><img src="../../images/icon.png" width="36" height="36" alt="">Stitchie</a>
-<nav class="links">
-<a href="../../zh-tw/guide/" aria-current="page">使用說明</a>
-<a href="../../zh-tw/changelog/">更新紀錄</a>
-<a href="../../zh-tw/support/">常見問題</a>
-</nav>
-<nav class="links langs" aria-label="語言">
+<details class="lang">
+<summary aria-label="語言: 繁體中文"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.500 18.400 12 21c-2.500-2.600-3.800-5.600-3.800-9S9.500 5.600 12 3z"/></svg>繁體中文</summary>
+<nav class="menu" aria-label="語言">
 <a href="../../guide/" lang="en" hreflang="en">English</a>
 <a href="../../zh-tw/guide/" lang="zh-TW" hreflang="zh-TW" aria-current="true">繁體中文</a>
 <a href="../../ja/guide/" lang="ja" hreflang="ja">日本語</a>
 </nav>
+</details>
+<nav class="links main" aria-label="Stitchie">
+<a href="../../zh-tw/guide/" aria-current="page">使用說明</a>
+<a href="../../zh-tw/changelog/">更新紀錄</a>
+<a href="../../zh-tw/support/">常見問題</a>
+</nav>
 </div></header>
 <main id="main" class="wrap page wide">
 <h1>使用說明</h1>
-<p class="lead">在 App 的「設定」裡也能看到同一份說明。</p>
+<p class="lead">Stitchie 的所有功能，一步一步說明。App 的「設定」裡也有精簡版。</p>
 <div class="manual">
-<nav class="toc" aria-label="目錄"><ul>
+<details class="toc-m"><summary>目錄</summary>
+<ul>
 <li><a href="#sectionProjects">專案管理</a></li>
 <li><a href="#sectionCharts">織圖</a></li>
 <li><a href="#sectionEditor">段落編輯</a></li>
+<li><a href="#text">從文字新增圈數</a></li>
 <li><a href="#sectionTracking">計數追蹤</a></li>
 <li><a href="#sectionCounter">自由計數</a></li>
 <li><a href="#sectionReminders">圈數提醒</a></li>
 <li><a href="#sectionTimer">編織計時</a></li>
-<li><a href="#sectionStitchLibrary">針法庫</a></li>
+<li><a href="#customStitches">自訂針法與樣板</a></li>
+<li><a href="#photos">照片</a></li>
+<li><a href="#share">匯入與匯出</a></li>
+<li><a href="#backup">iCloud 備份</a></li>
+<li><a href="#premium">免費版、廣告與 Premium</a></li>
+<li><a href="#settings">語言與設定</a></li>
+</ul></details>
+<script>for (const a of document.querySelectorAll('.toc-m a')) a.addEventListener('click', () => { a.closest('details').open = false })</script>
+<nav class="toc" aria-label="目錄"><ul>
+<li><a href="#sectionProjects">專案管理</a></li>
+<li><a href="#sectionCharts">織圖</a></li>
+<li><a href="#sectionEditor">段落編輯</a></li>
+<li><a href="#text">從文字新增圈數</a></li>
+<li><a href="#sectionTracking">計數追蹤</a></li>
+<li><a href="#sectionCounter">自由計數</a></li>
+<li><a href="#sectionReminders">圈數提醒</a></li>
+<li><a href="#sectionTimer">編織計時</a></li>
+<li><a href="#customStitches">自訂針法與樣板</a></li>
+<li><a href="#photos">照片</a></li>
+<li><a href="#share">匯入與匯出</a></li>
+<li><a href="#backup">iCloud 備份</a></li>
+<li><a href="#premium">免費版、廣告與 Premium</a></li>
+<li><a href="#settings">語言與設定</a></li>
 </ul></nav>
 <div>
 <section id="sectionProjects">
@@ -59,8 +86,9 @@
 <li>輸入專案名稱（例如：圍巾、帽子），並選擇針法類型。</li>
 <li>點擊「建立」完成新增，專案會出現在清單中。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-projects-zh-TW.jpg" width="640" height="458" alt="Stitchie 畫面：專案管理" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:91.3%;top:22.8%">1</span><span class="pin" style="left:4.9%;top:28.2%">3</span></span></div></div>
-<div class="tips"><h3>小技巧</h3><ul><li>左滑專案卡片，可顯示刪除按鈕。</li><li>長按專案卡片，可快速複製或刪除該專案。</li><li>進入專案詳細頁，可在「相片」區域新增參考照片或進度照片。</li></ul></div>
+<div class="tips"><h3>小技巧</h3><ul><li>左滑專案卡片，可顯示刪除按鈕。</li><li>長按專案卡片，可快速複製或刪除該專案。</li><li>進入專案詳細頁，可在「相片」區域新增參考照片或進度照片。</li><li>專案卡片會顯示進度。編輯專案時，可以填寫來源（書名、網址或影片連結）和備註。</li></ul></div>
 </div>
 </section>
 <section id="sectionCharts">
@@ -71,7 +99,10 @@
 <li>點擊「編輯織圖」進入段落編輯器，新增段落後加入針法。</li>
 <li>一個專案可以有多張織圖，計數時可以在織圖之間切換。</li>
 <li>可為織圖或段落加上備註，方便日後參考。</li>
+<li>新增織圖時，選「我有織圖」自己建立每一圈，或選「還沒有織圖，先計數」使用自由計數。</li>
+<li>選擇圈數編號從 0 還是從 1 開始。如果你的織圖有第 0 圈，就選 0。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-charts-zh-TW.jpg" width="640" height="1124" alt="Stitchie 畫面：織圖" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:75.7%;top:54.2%">1</span><span class="pin" style="left:6.3%;top:70.0%">2</span><span class="pin" style="left:2.8%;top:79.2%">3</span></span></div></div>
 <div class="tips"><h3>小技巧</h3><ul><li>左滑織圖卡片，可顯示刪除按鈕。</li><li>長按織圖卡片，可快速複製或刪除該織圖。</li><li>點擊專案詳細頁右上角的分享圖示，可匯出或匯入專案。</li></ul></div>
 </div>
@@ -84,8 +115,33 @@
 <li>可為段落加入「針法群組」，用於設定重複次數的花樣，例如：（下針 2、上針 2）× 5。</li>
 <li>點擊「從文字新增」，貼上英文縮寫的織圖文字，確認預覽後就能一次新增多圈。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-editor-zh-TW.jpg" width="640" height="1271" alt="Stitchie 畫面：段落編輯" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:95.1%;top:91.1%">1</span><span class="pin" style="left:34.7%;top:38.1%">2</span><span class="pin" style="left:3.5%;top:90.4%">3</span></span></div></div>
 <div class="tips"><h3>小技巧</h3><ul><li>長按任一段落，可進入多選模式，批次複製或刪除多個段落。</li><li>長按段落左側的拖曳把手（☰），可拖動段落調整順序。</li><li>在段落編輯器中也可長按針法項目多選，或拖曳把手調整針法順序。</li></ul></div>
+</div>
+</section>
+<section id="text">
+<h2>從文字新增圈數</h2>
+<div class="card plain">
+<ol class="steps">
+<li>在編輯畫面打開織圖，點「從文字新增」。棒針和鉤針都可以用。</li>
+<li>貼上用美式英文縮寫寫的織圖，每一行會變成一圈。開頭寫「R1:」或「Row 1:」都可以，寫「R4-R6:」會一次新增好幾圈相同的圈數。</li>
+<li>重複的寫法照織圖原本的樣子就行：「(sc, inc) x6」、「[k2, p2] x5」，或「*k1, p1; rep from * to end」。寫「sc around」或「k to end」時，針數會依上一圈計算。</li>
+<li>行尾的針數，例如 [18]，可以不寫。Stitchie 只用它來核對自己算出的針數，不一致時會提醒你。</li>
+<li>看一下預覽。如果有 Stitchie 看不懂的字，點「指定針法」選一個（你的自訂針法也在清單裡），或點「略過」。確認後就能一次新增所有圈數。</li>
+</ol>
+<pre class="example" lang="en" tabindex="0"><code># crochet
+R1: 6 sc in mr [6]
+R2: inc x6 [12]
+R3: (sc, inc) x6 [18]
+R4-R6: sc around [18]
+
+# knitting
+CO 20
+Row 1: *k1, p1; rep from * to end
+Row 2: k to end</code></pre>
+
+<div class="tips"><h3>小技巧</h3><ul><li>一次最多新增 500 圈。織圖很長的話，分段貼上。</li><li>在 App 裡點「寫法說明」，還有更多範例。</li><li>縮寫一律以美式解讀。如果鉤針織圖看起來用的是英式術語，Stitchie 會提醒你，新增前請逐圈確認。</li></ul></div>
 </div>
 </section>
 <section id="sectionTracking">
@@ -97,8 +153,9 @@
 <li>若針數點錯，點擊「← 上一針」退回一步，可跨圈退回。</li>
 <li>點擊「完成第 N 圈」可一次完成整圈；點擊「重新開始此圈」可歸零重數。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-tracking-zh-TW.jpg" width="640" height="1262" alt="Stitchie 畫面：計數追蹤" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:94.4%;top:83.8%">2</span><span class="pin" style="left:3.5%;top:82.4%">3</span><span class="pin" style="left:95.1%;top:97.5%">4</span></span></div><div class="shot"><img src="../../images/guide-stitches-zh-TW.jpg" width="640" height="438" alt="Stitchie 畫面：計數追蹤" loading="lazy"><span aria-hidden="true"></span></div></div>
-<div class="tips"><h3>小技巧</h3><ul><li>點擊花樣卡標題左右的 ‹ › 箭頭，可預覽其他圈的針法，不影響計數進度。</li><li>點擊花樣卡右上角的圖示，可切換針法的顯示模式（縮寫文字 ↔ 針法圖示）。</li><li>點擊花樣中的任一針法，可直接跳到那個位置繼續計數。</li></ul></div>
+<div class="tips"><h3>小技巧</h3><ul><li>點擊花樣卡標題左右的 ‹ › 箭頭，可預覽其他圈的針法，不影響計數進度。</li><li>點擊花樣卡右上角的圖示，可切換針法的顯示模式（縮寫文字 ↔ 針法圖示）。</li><li>覺得針法太小？點花樣上方有兩個「T」的按鈕，可以切換小、中、大。</li><li>點擊花樣中的任一針法，可直接跳到那個位置繼續計數。</li><li>每做一針，手機會輕輕震動一下；做完一圈時，震動會不一樣。</li></ul></div>
 </div>
 </section>
 <section id="sectionCounter">
@@ -110,6 +167,7 @@
 <li>按錯時點「−1」。在 0 針時，可以回到上一圈。</li>
 <li>點任一圈的紀錄可修改針數和備註。全部做完後，從右上角「⋯」選「完成計數」。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-counter-zh-TW.jpg" width="640" height="1271" alt="Stitchie 畫面：自由計數" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:94.4%;top:78.0%">2</span><span class="pin" style="left:4.9%;top:78.0%">3</span><span class="pin" style="left:45.1%;top:40.4%">4</span></span></div></div>
 
 </div>
@@ -122,6 +180,7 @@
 <li>前一圈會先預告。做到那一圈時會震動，並在上方顯示提醒，按「知道了」就會消失。</li>
 <li>在織圖中插入、移動或刪除圈數時，提醒會自動跟著調整。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-reminders-zh-TW.jpg" width="640" height="533" alt="Stitchie 畫面：圈數提醒" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:79.6%">1</span></span></div><div class="shot"><img src="../../images/guide-banner-zh-TW.jpg" width="640" height="284" alt="Stitchie 畫面：圈數提醒" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:79.9%;top:46.9%">1</span><span class="pin" style="left:73.3%;top:6.3%">2</span></span></div></div>
 
 </div>
@@ -134,19 +193,92 @@
 <li>鎖定手機或切換到其他 App 時會繼續計時。離開 10 分鐘以上，回來時會問你要不要算進去。</li>
 <li>忘記暫停時，可以在專案頁點「紀錄」，修改或刪除那一次的時間。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-time-zh-TW.jpg" width="640" height="307" alt="Stitchie 畫面：編織計時" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:56.3%;top:82.6%">1</span><span class="pin" style="left:69.4%;top:82.6%">3</span></span></div><div class="shot"><img src="../../images/guide-sessions-zh-TW.jpg" width="640" height="462" alt="Stitchie 畫面：編織計時" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:57.3%;top:49.0%">3</span></span></div></div>
 
 </div>
 </section>
-<section id="sectionStitchLibrary">
-<h2>針法庫</h2>
+<section id="customStitches">
+<h2>自訂針法與樣板</h2>
 <div class="card">
 <ol class="steps">
-<li>前往「設定 → 針法和樣板管理」，可新增自訂針法，設定名稱、縮寫和針數。</li>
-<li>「樣板」頁籤可儲存常用的針法群組。在段落編輯時，可從樣板快速套用。</li>
+<li>打開「設定」，進入「針法和樣板管理」。在「自訂針法」分頁可以新增 Stitchie 沒有的針法。</li>
+<li>點「＋ 新增自訂針法」，輸入名稱、選擇棒針或鉤針，也可以填寫英文名稱和縮寫。自訂針法是 Premium 功能。</li>
+<li>新增後，編輯圈數選針法時就會看到它。「從文字新增」也看得懂它的名稱和縮寫。</li>
+<li>想把一組針法存成樣板：在編輯圈數的畫面點「+ 新增群組」，並開啟「儲存為樣板」。也可以在針法和樣板管理點「＋ 新增樣板」。</li>
+<li>要再用的時候，點「+ 新增群組」，選「從樣板載入」。</li>
 </ol>
-<div class="shots"><div class="shot"><img src="../../images/guide-library-zh-TW.jpg" width="640" height="1271" alt="Stitchie 畫面：針法庫" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:92.0%">1</span><span class="pin" style="left:91.7%;top:9.6%">2</span></span></div></div>
-<div class="tips"><h3>小技巧</h3><ul><li>左滑自訂針法或樣板項目，可顯示刪除按鈕。</li></ul></div>
+
+<div class="shots"><div class="shot"><img src="../../images/guide-library-zh-TW.jpg" width="640" height="1271" alt="Stitchie 畫面：自訂針法與樣板" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:92.0%">2</span><span class="pin" style="left:91.7%;top:9.6%">4</span></span></div></div>
+<div class="tips"><h3>小技巧</h3><ul><li>在自訂針法或樣板上向左滑，可以刪除。</li><li>每個針法和樣板都會顯示你用過幾次。</li><li>樣板看一次廣告就能永久解鎖，Premium 也包含樣板。</li></ul></div>
+</div>
+</section>
+<section id="photos">
+<h2>照片</h2>
+<div class="card plain">
+<ol class="steps">
+<li>打開專案，找到「照片」區塊，點「+」拍照或從相簿選一張。</li>
+<li>點照片可以放大查看，用雙指縮放，看清楚織圖或針法的細節。</li>
+<li>每張照片可以標示為「參考圖」或「進度記錄」。選「設為封面」，就會顯示在專案卡片上。</li>
+</ol>
+
+
+<div class="tips"><h3>小技巧</h3><ul><li>免費版每個專案可放 1 張照片，看廣告最多再多放 2 張。Premium 沒有限制。</li><li>照片會一起備份到 iCloud；匯出專案時，也可以選擇要不要包含照片。</li></ul></div>
+</div>
+</section>
+<section id="share">
+<h2>匯入與匯出</h2>
+<div class="card plain">
+<ol class="steps">
+<li>點專案頁面上方的分享圖示。</li>
+<li>匯出：點「匯出專案」，選擇要包含追蹤進度，還是只匯出織圖，以及要不要包含照片。接著可以存成檔案，或用 AirDrop、訊息等其他 App 傳送。匯出是 Premium 功能。</li>
+<li>匯入：點「匯入專案」，從「檔案」App、AirDrop 或其他裝置選擇 Stitchie 的檔案。匯入前會先顯示預覽。</li>
+<li>選擇匯入方式：新增為新專案、覆蓋目前的專案，或把織圖合併到目前的專案。</li>
+</ol>
+
+
+<div class="tips"><h3>小技巧</h3><ul><li>傳給朋友時選純織圖，對方就能從第一針開始做。</li><li>匯入是免費的。</li></ul></div>
+</div>
+</section>
+<section id="backup">
+<h2>iCloud 備份</h2>
+<div class="card plain">
+<ol class="steps">
+<li>在「設定」開啟「備份到 iCloud」。之後 Stitchie 會自動備份你的專案、照片、自訂針法和樣板。</li>
+<li>想馬上備份，點「立即備份」，下方會顯示上次備份的時間。</li>
+<li>換新 iPhone 或重新安裝 Stitchie 後，登入同一個 iCloud 帳號，Stitchie 會詢問要不要還原專案。也可以在「設定」點「從 iCloud 還原」。</li>
+</ol>
+
+
+<div class="tips"><h3>小技巧</h3><ul><li>還原會把 iCloud 裡的專案加進來，裝置上原有的專案不會被刪除。如果兩邊有同一個專案，會保留最近編輯的那一份。</li><li>需要登入 iCloud，並在 iCloud Drive 開啟 Stitchie。</li><li>「刪除 iCloud 備份」會移除備份並關閉自動備份，裝置上的專案不受影響。</li></ul></div>
+</div>
+</section>
+<section id="premium">
+<h2>免費版、廣告與 Premium</h2>
+<div class="card plain">
+<ol class="steps">
+<li>免費版有追蹤、自由計數、圈數提醒、編織計時和文字新增。專案數量、照片數量和針法分類有上限。</li>
+<li>碰到上限時，可以看廣告多解鎖一些，例如多一個專案、多一張照片，或一個針法分類。</li>
+<li>想移除上限和廣告，到「設定」購買 Premium。這是一次性購買，不是訂閱。</li>
+<li>之前買過，或換了裝置？到「設定」點「恢復購買」，請使用當初購買時的 Apple 帳號。</li>
+<li>有優惠碼的話，在「設定」點「輸入優惠碼」。</li>
+</ol>
+
+
+<div class="tips"><h3>小技巧</h3><ul><li>首頁的表格列出了兩種方案各自包含的功能。</li></ul></div>
+</div>
+</section>
+<section id="settings">
+<h2>語言與設定</h2>
+<div class="card plain">
+<ol class="steps">
+<li>Stitchie 有 English、繁體中文和日本語。在「設定」的「語言」可以切換。如果 iPhone 使用其他語言，Stitchie 會以英文開啟。</li>
+<li>在使用說明點「重新觀看操作提示」，可以再看一次每個畫面的初次使用提示。</li>
+<li>如果喜歡這個 App，歡迎點「為 Stitchie 評分」，讓更多編織的人找到它。</li>
+</ol>
+
+
+
 </div>
 </section>
 </div>

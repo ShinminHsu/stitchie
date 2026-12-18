@@ -25,30 +25,57 @@
 <a class="skip" href="#main">本文へ移動</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="../../ja/"><img src="../../images/icon.png" width="36" height="36" alt="">Stitchie</a>
-<nav class="links">
-<a href="../../ja/guide/" aria-current="page">使い方</a>
-<a href="../../ja/changelog/">更新情報</a>
-<a href="../../ja/support/">サポート</a>
-</nav>
-<nav class="links langs" aria-label="言語">
+<details class="lang">
+<summary aria-label="言語: 日本語"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.500 18.400 12 21c-2.500-2.600-3.800-5.600-3.800-9S9.500 5.600 12 3z"/></svg>日本語</summary>
+<nav class="menu" aria-label="言語">
 <a href="../../guide/" lang="en" hreflang="en">English</a>
 <a href="../../zh-tw/guide/" lang="zh-TW" hreflang="zh-TW">繁體中文</a>
 <a href="../../ja/guide/" lang="ja" hreflang="ja" aria-current="true">日本語</a>
 </nav>
+</details>
+<nav class="links main" aria-label="Stitchie">
+<a href="../../ja/guide/" aria-current="page">使い方</a>
+<a href="../../ja/changelog/">更新情報</a>
+<a href="../../ja/support/">サポート</a>
+</nav>
 </div></header>
 <main id="main" class="wrap page wide">
 <h1>ユーザーガイド</h1>
-<p class="lead">同じ説明は、アプリの「設定」からも読めます。</p>
+<p class="lead">Stitchie でできることを、順番にご案内します。アプリの「設定」にも短い版があります。</p>
 <div class="manual">
-<nav class="toc" aria-label="目次"><ul>
+<details class="toc-m"><summary>目次</summary>
+<ul>
 <li><a href="#sectionProjects">プロジェクト管理</a></li>
 <li><a href="#sectionCharts">チャート</a></li>
 <li><a href="#sectionEditor">段の編集</a></li>
+<li><a href="#text">テキストから段を追加</a></li>
 <li><a href="#sectionTracking">カウント追跡</a></li>
 <li><a href="#sectionCounter">フリーカウント</a></li>
 <li><a href="#sectionReminders">段のリマインダー</a></li>
 <li><a href="#sectionTimer">編み時間の計測</a></li>
-<li><a href="#sectionStitchLibrary">針目ライブラリ</a></li>
+<li><a href="#customStitches">カスタム編み目とテンプレート</a></li>
+<li><a href="#photos">写真</a></li>
+<li><a href="#share">インポートとエクスポート</a></li>
+<li><a href="#backup">iCloud バックアップ</a></li>
+<li><a href="#premium">無料版・広告・Premium</a></li>
+<li><a href="#settings">言語と設定</a></li>
+</ul></details>
+<script>for (const a of document.querySelectorAll('.toc-m a')) a.addEventListener('click', () => { a.closest('details').open = false })</script>
+<nav class="toc" aria-label="目次"><ul>
+<li><a href="#sectionProjects">プロジェクト管理</a></li>
+<li><a href="#sectionCharts">チャート</a></li>
+<li><a href="#sectionEditor">段の編集</a></li>
+<li><a href="#text">テキストから段を追加</a></li>
+<li><a href="#sectionTracking">カウント追跡</a></li>
+<li><a href="#sectionCounter">フリーカウント</a></li>
+<li><a href="#sectionReminders">段のリマインダー</a></li>
+<li><a href="#sectionTimer">編み時間の計測</a></li>
+<li><a href="#customStitches">カスタム編み目とテンプレート</a></li>
+<li><a href="#photos">写真</a></li>
+<li><a href="#share">インポートとエクスポート</a></li>
+<li><a href="#backup">iCloud バックアップ</a></li>
+<li><a href="#premium">無料版・広告・Premium</a></li>
+<li><a href="#settings">言語と設定</a></li>
 </ul></nav>
 <div>
 <section id="sectionProjects">
@@ -59,8 +86,9 @@
 <li>プロジェクト名（例：マフラー、帽子）を入力し、編み物の種類を選択します。</li>
 <li>「作成」をタップして完了です。プロジェクトが一覧に表示されます。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-projects-ja.jpg" width="640" height="458" alt="Stitchie の画面：プロジェクト管理" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:91.3%;top:22.8%">1</span><span class="pin" style="left:4.9%;top:28.2%">3</span></span></div></div>
-<div class="tips"><h3>ヒント</h3><ul><li>プロジェクトカードを左スワイプすると削除ボタンが表示されます。</li><li>プロジェクトカードを長押しすると、コピーまたは削除できます。</li><li>プロジェクト詳細の写真セクションで参考写真や進捗写真を追加できます。</li></ul></div>
+<div class="tips"><h3>ヒント</h3><ul><li>プロジェクトカードを左スワイプすると削除ボタンが表示されます。</li><li>プロジェクトカードを長押しすると、コピーまたは削除できます。</li><li>プロジェクト詳細の写真セクションで参考写真や進捗写真を追加できます。</li><li>プロジェクトのカードには進み具合が表示されます。プロジェクトを編集すると、参考資料（本、リンク、動画など）とメモを入力できます。</li></ul></div>
 </div>
 </section>
 <section id="sectionCharts">
@@ -71,7 +99,10 @@
 <li>「チャートを編集」をタップしてエディタを開き、段と針目を追加します。</li>
 <li>1つのプロジェクトに複数のチャートを追加でき、追跡中に切り替えられます。</li>
 <li>チャートや段にメモを追加して後から参照できるようにします。</li>
+<li>チャートを追加するときは、自分で段を作る「編み図がある」か、フリーカウントの「編み図はまだない、数えるだけ」を選びます。</li>
+<li>段番号を 0 から始めるか 1 から始めるかを選びます。編み図に 0 段目がある場合は 0 を選びます。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-charts-ja.jpg" width="640" height="1124" alt="Stitchie の画面：チャート" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:75.7%;top:54.2%">1</span><span class="pin" style="left:6.3%;top:70.0%">2</span><span class="pin" style="left:2.8%;top:79.2%">3</span></span></div></div>
 <div class="tips"><h3>ヒント</h3><ul><li>チャートカードを左スワイプすると削除ボタンが表示されます。</li><li>チャートカードを長押しすると、コピーまたは削除できます。</li><li>プロジェクト詳細のシェアアイコンをタップしてインポート・エクスポートできます。</li></ul></div>
 </div>
@@ -84,8 +115,33 @@
 <li>「グループを追加」で繰り返しパターンのグループを作成できます（例：（表目2、裏目2）×5）。</li>
 <li>「テキストから追加」をタップして英語の略語の編み図を貼り付け、プレビューを確認すると、複数の段をまとめて追加できます。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-editor-ja.jpg" width="640" height="1271" alt="Stitchie の画面：段の編集" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:95.1%;top:91.1%">1</span><span class="pin" style="left:34.7%;top:38.1%">2</span><span class="pin" style="left:3.5%;top:90.4%">3</span></span></div></div>
 <div class="tips"><h3>ヒント</h3><ul><li>段を長押しすると選択モードに入り、複数の段をまとめてコピー・削除できます。</li><li>段の左側のドラッグハンドル（☰）を長押しして、順序を変更できます。</li><li>針目エディタでも針目を長押しで複数選択、またはハンドルでドラッグして並び替えができます。</li></ul></div>
+</div>
+</section>
+<section id="text">
+<h2>テキストから段を追加</h2>
+<div class="card plain">
+<ol class="steps">
+<li>エディタでチャートを開き、「テキストから追加」をタップします。棒針編みにもかぎ針編みにも使えます。</li>
+<li>アメリカ式の英語略語で書かれた編み図を貼り付けます。1 行が 1 段になります。行頭の「R1:」や「Row 1:」はあってもなくても大丈夫です。「R4-R6:」と書くと、同じ編み目の段をまとめて追加できます。</li>
+<li>繰り返しは編み図の書き方のままで読み取れます。「(sc, inc) x6」「[k2, p2] x5」「*k1, p1; rep from * to end」など。「sc around」や「k to end」は、前の段の目数をもとに数えます。</li>
+<li>行末の目数（[18] など）は書かなくても構いません。Stitchie が数えた合計と照らし合わせるためだけに使い、合わないときはお知らせします。</li>
+<li>確認画面を見ます。読み取れない言葉があるときは、「編み方を選ぶ」で編み目を選ぶ（カスタム編み目も候補に出ます）か、「スキップ」をタップします。確認できたら、すべての段をまとめて追加します。</li>
+</ol>
+<pre class="example" lang="en" tabindex="0"><code># crochet
+R1: 6 sc in mr [6]
+R2: inc x6 [12]
+R3: (sc, inc) x6 [18]
+R4-R6: sc around [18]
+
+# knitting
+CO 20
+Row 1: *k1, p1; rep from * to end
+Row 2: k to end</code></pre>
+
+<div class="tips"><h3>ヒント</h3><ul><li>一度に追加できるのは最大 500 段です。長い編み図は、何回かに分けて貼り付けてください。</li><li>アプリの「書き方」に、さらに多くの例があります。</li><li>略語はアメリカ式として読み取ります。かぎ針編みの編み図がイギリス式らしいときは Stitchie がお知らせしますので、追加する前に各段を確認してください。</li></ul></div>
 </div>
 </section>
 <section id="sectionTracking">
@@ -97,8 +153,9 @@
 <li>間違えた場合は「← 前へ」をタップして戻れます。段をまたいで戻ることも可能。</li>
 <li>「N 段目を完了」で一気に完了、「段をリセット」でやり直しができます。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-tracking-ja.jpg" width="640" height="1262" alt="Stitchie の画面：カウント追跡" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:94.4%;top:83.8%">2</span><span class="pin" style="left:3.5%;top:82.4%">3</span><span class="pin" style="left:95.1%;top:97.5%">4</span></span></div><div class="shot"><img src="../../images/guide-stitches-ja.jpg" width="640" height="438" alt="Stitchie の画面：カウント追跡" loading="lazy"><span aria-hidden="true"></span></div></div>
-<div class="tips"><h3>ヒント</h3><ul><li>パターンカードの ‹ › 矢印をタップして他の段をプレビュー。進捗には影響しません。</li><li>パターンカード右上のアイコンで略語テキストと針目アイコン表示を切り替えられます。</li><li>パターン内の針目ブロックをタップすると、その位置に直接ジャンプできます。</li></ul></div>
+<div class="tips"><h3>ヒント</h3><ul><li>パターンカードの ‹ › 矢印をタップして他の段をプレビュー。進捗には影響しません。</li><li>パターンカード右上のアイコンで略語テキストと針目アイコン表示を切り替えられます。</li><li>編み目が小さいときは、パターンの上にある「T」が 2 つ並んだボタンで、小・中・大を切り替えられます。</li><li>パターン内の針目ブロックをタップすると、その位置に直接ジャンプできます。</li><li>1 目ごとに軽く振動し、1 段編み終えると違う振動でお知らせします。</li></ul></div>
 </div>
 </section>
 <section id="sectionCounter">
@@ -110,6 +167,7 @@
 <li>間違えたら「−1」をタップします。0 目のときは前の段に戻れます。</li>
 <li>記録した段をタップすると、目数とメモを変更できます。すべて編み終えたら、右上の「⋯」から「カウントを完了」を選びます。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-counter-ja.jpg" width="640" height="1271" alt="Stitchie の画面：フリーカウント" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:94.4%;top:78.0%">2</span><span class="pin" style="left:4.9%;top:78.0%">3</span><span class="pin" style="left:45.1%;top:40.4%">4</span></span></div></div>
 
 </div>
@@ -122,6 +180,7 @@
 <li>1 段前に予告が表示されます。その段になると振動し、上に表示されたリマインダーは「OK」をタップすると消えます。</li>
 <li>チャートで段を挿入、移動、削除すると、リマインダーも自動で移動します。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-reminders-ja.jpg" width="640" height="533" alt="Stitchie の画面：段のリマインダー" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:79.6%">1</span></span></div><div class="shot"><img src="../../images/guide-banner-ja.jpg" width="640" height="284" alt="Stitchie の画面：段のリマインダー" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:79.9%;top:46.9%">1</span><span class="pin" style="left:73.3%;top:6.3%">2</span></span></div></div>
 
 </div>
@@ -134,19 +193,92 @@
 <li>iPhone をロックしたり、ほかのアプリを使ったりしている間も計測は続きます。10 分以上離れた場合は、戻ったときにその時間を含めるか確認します。</li>
 <li>一時停止を忘れたときは、プロジェクト画面の「履歴」から時間を編集または削除できます。</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../../images/guide-time-ja.jpg" width="640" height="307" alt="Stitchie の画面：編み時間の計測" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:56.3%;top:82.6%">1</span><span class="pin" style="left:69.4%;top:82.6%">3</span></span></div><div class="shot"><img src="../../images/guide-sessions-ja.jpg" width="640" height="462" alt="Stitchie の画面：編み時間の計測" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:57.3%;top:49.0%">3</span></span></div></div>
 
 </div>
 </section>
-<section id="sectionStitchLibrary">
-<h2>針目ライブラリ</h2>
+<section id="customStitches">
+<h2>カスタム編み目とテンプレート</h2>
 <div class="card">
 <ol class="steps">
-<li>設定 → 針目とテンプレート管理からカスタム針目を追加できます。</li>
-<li>テンプレートタブでよく使う針目グループを保存。段編集時にワンタップで適用できます。</li>
+<li>「設定」を開き、「針目とテンプレート管理」に進みます。「カスタム編み目」タブで、Stitchie にない編み目を追加できます。</li>
+<li>「＋ カスタム編み目を追加」をタップし、名前を入力して、棒針編みかかぎ針編みかを選びます。英語名と略語も入力できます。カスタム編み目は Premium の機能です。</li>
+<li>追加した編み目は、段を編集するときの編み目の選択に表示されます。「テキストから追加」でも、名前と略語から読み取れます。</li>
+<li>編み目のまとまりをテンプレートにするには、段の編集画面で「＋ グループを追加」をタップし、「テンプレートとして保存」をオンにします。針目とテンプレート管理で「＋ テンプレートを追加」をタップしても作れます。</li>
+<li>もう一度使うときは、「＋ グループを追加」をタップして、「テンプレートから読込」を選びます。</li>
 </ol>
-<div class="shots"><div class="shot"><img src="../../images/guide-library-ja.jpg" width="640" height="1271" alt="Stitchie の画面：針目ライブラリ" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:92.0%">1</span><span class="pin" style="left:91.7%;top:9.6%">2</span></span></div></div>
-<div class="tips"><h3>ヒント</h3><ul><li>カスタム針目やテンプレートを左スワイプで削除できます。</li></ul></div>
+
+<div class="shots"><div class="shot"><img src="../../images/guide-library-ja.jpg" width="640" height="1271" alt="Stitchie の画面：カスタム編み目とテンプレート" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:92.0%">2</span><span class="pin" style="left:91.7%;top:9.6%">4</span></span></div></div>
+<div class="tips"><h3>ヒント</h3><ul><li>カスタム編み目やテンプレートを左にスワイプすると、削除できます。</li><li>編み目とテンプレートごとに、使った回数が表示されます。</li><li>テンプレートは広告を 1 回見ると永久にロック解除され、Premium にも含まれます。</li></ul></div>
+</div>
+</section>
+<section id="photos">
+<h2>写真</h2>
+<div class="card plain">
+<ol class="steps">
+<li>プロジェクトを開き、「写真」の欄で「+」をタップして、写真を撮るか、ライブラリから選びます。</li>
+<li>写真をタップすると大きく表示されます。ピンチで拡大して、編み図や編み目の細かいところを確認できます。</li>
+<li>写真ごとに「参考図」か「進捗記録」を選べます。「カバーに設定」を選ぶと、プロジェクトのカードに表示されます。</li>
+</ol>
+
+
+<div class="tips"><h3>ヒント</h3><ul><li>無料版は 1 プロジェクトにつき写真 1 枚です。広告を見ると、あと 2 枚まで増やせます。Premium は無制限です。</li><li>写真は iCloud バックアップにも含まれます。プロジェクトをエクスポートするときは、写真を含めるかどうか選べます。</li></ul></div>
+</div>
+</section>
+<section id="share">
+<h2>インポートとエクスポート</h2>
+<div class="card plain">
+<ol class="steps">
+<li>プロジェクト画面の上にある共有アイコンをタップします。</li>
+<li>エクスポートは「プロジェクトをエクスポート」をタップします。進捗も含めるか編み図だけにするか、写真を含めるかを選び、ファイルに保存するか、AirDrop やメッセージなどのアプリで送ります。エクスポートは Premium の機能です。</li>
+<li>インポートは「プロジェクトをインポート」をタップし、「ファイル」アプリや AirDrop、ほかのデバイスから Stitchie のファイルを選びます。取り込む前に、内容を確認できます。</li>
+<li>取り込み方を選びます。新しいプロジェクトにする、今のプロジェクトを上書きする、今のプロジェクトにチャートを統合する、のどれかです。</li>
+</ol>
+
+
+<div class="tips"><h3>ヒント</h3><ul><li>友だちには「編み図のみ」のファイルを送ると、最初の 1 目から編み始められます。</li><li>インポートは無料です。</li></ul></div>
+</div>
+</section>
+<section id="backup">
+<h2>iCloud バックアップ</h2>
+<div class="card plain">
+<ol class="steps">
+<li>「設定」で「iCloudにバックアップ」をオンにします。プロジェクト、写真、カスタム編み目、テンプレートが自動でバックアップされます。</li>
+<li>すぐにバックアップしたいときは「今すぐバックアップ」をタップします。前回のバックアップ日時は下に表示されます。</li>
+<li>新しい iPhone に替えたときや、Stitchie を入れ直したときは、同じ iCloud アカウントでサインインすると、復元するかどうかたずねられます。「設定」の「iCloudから復元」からも復元できます。</li>
+</ol>
+
+
+<div class="tips"><h3>ヒント</h3><ul><li>復元では、iCloud のプロジェクトが追加され、デバイス内のプロジェクトはそのまま残ります。同じプロジェクトが両方にあるときは、最後に編集したほうが残ります。</li><li>iCloud にサインインし、Stitchie の iCloud Drive をオンにしておく必要があります。</li><li>「iCloudバックアップを削除」を選ぶと、バックアップを削除して自動バックアップをオフにします。デバイス内のプロジェクトは消えません。</li></ul></div>
+</div>
+</section>
+<section id="premium">
+<h2>無料版・広告・Premium</h2>
+<div class="card plain">
+<ol class="steps">
+<li>無料版でも、追跡、フリーカウント、段のリマインダー、編み時間の計測、テキストから追加が使えます。プロジェクト数、写真の枚数、編み目のカテゴリには上限があります。</li>
+<li>上限に達したときは、広告を見ると少しだけ増やせます。プロジェクト 1 つ、写真 1 枚、編み目のカテゴリ 1 つなどです。</li>
+<li>上限と広告をなくすには、「設定」から Premium を購入します。サブスクリプションではなく、1 回だけの購入です。</li>
+<li>以前に購入した場合や、別のデバイスで使う場合は、「設定」の「購入を復元」をタップします。購入したときと同じ Apple アカウントを使ってください。</li>
+<li>プロモコードをお持ちの場合は、「設定」の「プロモコードを入力」からどうぞ。</li>
+</ol>
+
+
+<div class="tips"><h3>ヒント</h3><ul><li>ホームページの表で、プランごとの内容を確認できます。</li></ul></div>
+</div>
+</section>
+<section id="settings">
+<h2>言語と設定</h2>
+<div class="card plain">
+<ol class="steps">
+<li>Stitchie は English、繁體中文、日本語で使えます。「設定」の「言語」で切り替えます。iPhone がほかの言語のときは、英語で始まります。</li>
+<li>「使い方」の「ヒントを再表示」をタップすると、各画面の初回ヒントをもう一度見られます。</li>
+<li>アプリを気に入ったら、「Stitchie を評価する」からぜひ評価してください。ほかの編み物好きの方が見つけやすくなります。</li>
+</ol>
+
+
+
 </div>
 </section>
 </div>

@@ -25,30 +25,57 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="../"><img src="../images/icon.png" width="36" height="36" alt="">Stitchie</a>
-<nav class="links">
-<a href="../guide/" aria-current="page">Guide</a>
-<a href="../changelog/">What’s new</a>
-<a href="../support/">Support</a>
-</nav>
-<nav class="links langs" aria-label="Language">
+<details class="lang">
+<summary aria-label="Language: English"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.500 18.400 12 21c-2.500-2.600-3.800-5.600-3.800-9S9.500 5.600 12 3z"/></svg>English</summary>
+<nav class="menu" aria-label="Language">
 <a href="../guide/" lang="en" hreflang="en" aria-current="true">English</a>
 <a href="../zh-tw/guide/" lang="zh-TW" hreflang="zh-TW">繁體中文</a>
 <a href="../ja/guide/" lang="ja" hreflang="ja">日本語</a>
 </nav>
+</details>
+<nav class="links main" aria-label="Stitchie">
+<a href="../guide/" aria-current="page">Guide</a>
+<a href="../changelog/">What’s new</a>
+<a href="../support/">Support</a>
+</nav>
 </div></header>
 <main id="main" class="wrap page wide">
 <h1>User Guide</h1>
-<p class="lead">The same guide is in the app, under Settings.</p>
+<p class="lead">Everything Stitchie can do, step by step. A shorter version is in the app, under Settings.</p>
 <div class="manual">
-<nav class="toc" aria-label="Contents"><ul>
+<details class="toc-m"><summary>Contents</summary>
+<ul>
 <li><a href="#sectionProjects">Project Management</a></li>
 <li><a href="#sectionCharts">Charts</a></li>
 <li><a href="#sectionEditor">Round Editing</a></li>
+<li><a href="#text">Adding Rounds from Text</a></li>
 <li><a href="#sectionTracking">Stitch Tracking</a></li>
 <li><a href="#sectionCounter">Simple Counter</a></li>
 <li><a href="#sectionReminders">Round Reminders</a></li>
 <li><a href="#sectionTimer">Work Timer</a></li>
-<li><a href="#sectionStitchLibrary">Stitch Library</a></li>
+<li><a href="#customStitches">Custom Stitches and Templates</a></li>
+<li><a href="#photos">Photos</a></li>
+<li><a href="#share">Importing and Exporting</a></li>
+<li><a href="#backup">iCloud Backup</a></li>
+<li><a href="#premium">Free, Ads, and Premium</a></li>
+<li><a href="#settings">Language and Settings</a></li>
+</ul></details>
+<script>for (const a of document.querySelectorAll('.toc-m a')) a.addEventListener('click', () => { a.closest('details').open = false })</script>
+<nav class="toc" aria-label="Contents"><ul>
+<li><a href="#sectionProjects">Project Management</a></li>
+<li><a href="#sectionCharts">Charts</a></li>
+<li><a href="#sectionEditor">Round Editing</a></li>
+<li><a href="#text">Adding Rounds from Text</a></li>
+<li><a href="#sectionTracking">Stitch Tracking</a></li>
+<li><a href="#sectionCounter">Simple Counter</a></li>
+<li><a href="#sectionReminders">Round Reminders</a></li>
+<li><a href="#sectionTimer">Work Timer</a></li>
+<li><a href="#customStitches">Custom Stitches and Templates</a></li>
+<li><a href="#photos">Photos</a></li>
+<li><a href="#share">Importing and Exporting</a></li>
+<li><a href="#backup">iCloud Backup</a></li>
+<li><a href="#premium">Free, Ads, and Premium</a></li>
+<li><a href="#settings">Language and Settings</a></li>
 </ul></nav>
 <div>
 <section id="sectionProjects">
@@ -59,8 +86,9 @@
 <li>Enter a project name (e.g. Scarf, Hat) and choose a craft type.</li>
 <li>Tap &quot;Create&quot; to finish. The project will appear in your list.</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../images/guide-projects-en.jpg" width="640" height="458" alt="Stitchie screen: Project Management" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:91.3%;top:22.8%">1</span><span class="pin" style="left:4.9%;top:28.2%">3</span></span></div></div>
-<div class="tips"><h3>Tips</h3><ul><li>Swipe left on a project card to reveal the delete button.</li><li>Long-press a project card to duplicate or delete it.</li><li>In the project detail screen, add reference or progress photos in the Photos section.</li></ul></div>
+<div class="tips"><h3>Tips</h3><ul><li>Swipe left on a project card to reveal the delete button.</li><li>Long-press a project card to duplicate or delete it.</li><li>In the project detail screen, add reference or progress photos in the Photos section.</li><li>Each project card shows your progress. When you edit a project, you can add a source (a book, link, or video) and notes.</li></ul></div>
 </div>
 </section>
 <section id="sectionCharts">
@@ -71,7 +99,10 @@
 <li>Tap &quot;Edit Chart&quot; to open the editor, then add rounds and stitches.</li>
 <li>A project can have multiple charts. You can switch between them while tracking.</li>
 <li>Add notes to charts or rounds for future reference.</li>
+<li>When you add a chart, choose &quot;I have a pattern&quot; to build the rounds yourself, or &quot;No pattern yet, just count&quot; for the simple counter.</li>
+<li>Choose whether round numbers start from 0 or 1. Pick 0 if your pattern has a round 0.</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../images/guide-charts-en.jpg" width="640" height="1124" alt="Stitchie screen: Charts" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:75.7%;top:54.2%">1</span><span class="pin" style="left:6.3%;top:70.0%">2</span><span class="pin" style="left:2.8%;top:79.2%">3</span></span></div></div>
 <div class="tips"><h3>Tips</h3><ul><li>Swipe left on a chart card to reveal the delete button.</li><li>Long-press a chart card to duplicate or delete it.</li><li>Tap the share icon in the project detail header to import or export the project.</li></ul></div>
 </div>
@@ -84,8 +115,33 @@
 <li>Use &quot;Add Group&quot; to create a repeated stitch group, e.g. (k2, p2) × 5.</li>
 <li>Tap &quot;Add from Text&quot; and paste a pattern in English abbreviations. Check the preview, then add all the rounds at once.</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../images/guide-editor-en.jpg" width="640" height="1271" alt="Stitchie screen: Round Editing" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:95.1%;top:91.1%">1</span><span class="pin" style="left:34.7%;top:38.1%">2</span><span class="pin" style="left:3.5%;top:90.4%">3</span></span></div></div>
 <div class="tips"><h3>Tips</h3><ul><li>Long-press any round to enter selection mode and batch copy or delete multiple rounds.</li><li>Long-press the drag handle (☰) on the left of a round to drag and reorder.</li><li>In the round editor, long-press stitch items to multi-select, or drag the handle to reorder.</li></ul></div>
+</div>
+</section>
+<section id="text">
+<h2>Adding Rounds from Text</h2>
+<div class="card plain">
+<ol class="steps">
+<li>Open a chart in the editor and tap &quot;Add from Text&quot;. It works for both knitting and crochet.</li>
+<li>Paste a pattern written in US English abbreviations. Each line becomes one round. A leading &quot;R1:&quot; or &quot;Row 1:&quot; is fine, and &quot;R4-R6:&quot; adds several rounds with the same stitches.</li>
+<li>Repeats work the way patterns write them: &quot;(sc, inc) x6&quot;, &quot;[k2, p2] x5&quot;, or &quot;*k1, p1; rep from * to end&quot;. &quot;sc around&quot; or &quot;k to end&quot; takes its count from the previous round.</li>
+<li>A stitch count at the end of a line, like [18], is optional. Stitchie only uses it to check its own total, and warns you if the two don’t match.</li>
+<li>Check the preview. If Stitchie doesn’t recognize a word, tap &quot;Pick Stitch&quot; to choose one (your custom stitches are in the list), or tap &quot;Skip&quot;. Then add all the rounds at once.</li>
+</ol>
+<pre class="example" lang="en" tabindex="0"><code># crochet
+R1: 6 sc in mr [6]
+R2: inc x6 [12]
+R3: (sc, inc) x6 [18]
+R4-R6: sc around [18]
+
+# knitting
+CO 20
+Row 1: *k1, p1; rep from * to end
+Row 2: k to end</code></pre>
+
+<div class="tips"><h3>Tips</h3><ul><li>You can add up to 500 rounds at a time. For a longer pattern, paste it in sections.</li><li>Tap &quot;How to write it&quot; in the app for more examples.</li><li>Abbreviations are read as US terms. If a crochet pattern looks like it uses UK terms, Stitchie warns you. Check each round before you add it.</li></ul></div>
 </div>
 </section>
 <section id="sectionTracking">
@@ -97,8 +153,9 @@
 <li>Tap &quot;← Prev&quot; to go back one stitch — even across round boundaries.</li>
 <li>Tap &quot;Complete Round N&quot; to finish a full round instantly, or &quot;Restart Round&quot; to start the round over.</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../images/guide-tracking-en.jpg" width="640" height="1262" alt="Stitchie screen: Stitch Tracking" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:94.4%;top:83.8%">2</span><span class="pin" style="left:3.5%;top:82.4%">3</span><span class="pin" style="left:95.1%;top:97.5%">4</span></span></div><div class="shot"><img src="../images/guide-stitches-en.jpg" width="640" height="438" alt="Stitchie screen: Stitch Tracking" loading="lazy"><span aria-hidden="true"></span></div></div>
-<div class="tips"><h3>Tips</h3><ul><li>Tap the ‹ › arrows in the pattern card header to preview other rounds without affecting your progress.</li><li>Tap the icon button in the top-right of the pattern card to toggle between abbreviation text and stitch icons.</li><li>Tap any stitch block in the pattern to jump directly to that position.</li></ul></div>
+<div class="tips"><h3>Tips</h3><ul><li>Tap the ‹ › arrows in the pattern card header to preview other rounds without affecting your progress.</li><li>Tap the icon button in the top-right of the pattern card to toggle between abbreviation text and stitch icons.</li><li>Stitches too small? Tap the two-T button above the pattern to switch between small, medium, and large.</li><li>Tap any stitch block in the pattern to jump directly to that position.</li><li>Your phone gives a light tap with each stitch, and a different one when you finish a round.</li></ul></div>
 </div>
 </section>
 <section id="sectionCounter">
@@ -110,6 +167,7 @@
 <li>Tap −1 to fix a mistake. At 0 stitches, it takes you back to the previous round.</li>
 <li>Tap a recorded round to change its count or note. When everything is done, choose &quot;Finish Counting&quot; from the ⋯ menu.</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../images/guide-counter-en.jpg" width="640" height="1271" alt="Stitchie screen: Simple Counter" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:94.4%;top:78.0%">2</span><span class="pin" style="left:4.9%;top:78.0%">3</span><span class="pin" style="left:45.1%;top:40.4%">4</span></span></div></div>
 
 </div>
@@ -122,6 +180,7 @@
 <li>You get a heads-up one round before. At the round itself, your phone vibrates and the reminder stays at the top until you tap &quot;Got It&quot;.</li>
 <li>When you insert, move, or delete rounds in a chart, reminders move with them.</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../images/guide-reminders-en.jpg" width="640" height="533" alt="Stitchie screen: Round Reminders" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:79.6%">1</span></span></div><div class="shot"><img src="../images/guide-banner-en.jpg" width="640" height="284" alt="Stitchie screen: Round Reminders" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:79.9%;top:46.9%">1</span><span class="pin" style="left:73.3%;top:6.3%">2</span></span></div></div>
 
 </div>
@@ -134,19 +193,92 @@
 <li>The timer keeps running while your phone is locked or you use another app. If you are away for 10 minutes or more, you will be asked whether to count that time.</li>
 <li>Forgot to pause? Tap History on the project page to change or delete that entry.</li>
 </ol>
+
 <div class="shots"><div class="shot"><img src="../images/guide-time-en.jpg" width="640" height="307" alt="Stitchie screen: Work Timer" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:56.3%;top:82.6%">1</span><span class="pin" style="left:69.4%;top:82.6%">3</span></span></div><div class="shot"><img src="../images/guide-sessions-en.jpg" width="640" height="462" alt="Stitchie screen: Work Timer" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:57.3%;top:49.0%">3</span></span></div></div>
 
 </div>
 </section>
-<section id="sectionStitchLibrary">
-<h2>Stitch Library</h2>
+<section id="customStitches">
+<h2>Custom Stitches and Templates</h2>
 <div class="card">
 <ol class="steps">
-<li>Go to Settings → Stitch &amp; Template Library to create custom stitches with custom abbreviations and stitch counts.</li>
-<li>The Templates tab lets you save stitch groups. Apply them with one tap when building chart rounds.</li>
+<li>Open Settings, then &quot;Stitch &amp; Template Library&quot;. The Custom Stitches tab is where you add stitches Stitchie doesn’t have.</li>
+<li>Tap &quot;+ Add Custom Stitch&quot;. Enter a name, choose knitting or crochet, and add an English name and abbreviation if you like. Custom stitches are a Premium feature.</li>
+<li>Your stitch now appears in the stitch picker when you edit a round. Add from Text also recognizes its name and abbreviation.</li>
+<li>To save a group of stitches as a template, tap &quot;+ Add Group&quot; in the round editor and turn on &quot;Save as Template&quot;. You can also tap &quot;+ Add Template&quot; in the library.</li>
+<li>To reuse one, tap &quot;+ Add Group&quot; and choose &quot;Load from Template&quot;.</li>
 </ol>
-<div class="shots"><div class="shot"><img src="../images/guide-library-en.jpg" width="640" height="1271" alt="Stitchie screen: Stitch Library" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:92.0%">1</span><span class="pin" style="left:91.7%;top:9.6%">2</span></span></div></div>
-<div class="tips"><h3>Tips</h3><ul><li>Swipe left on any custom stitch or template to delete it.</li></ul></div>
+
+<div class="shots"><div class="shot"><img src="../images/guide-library-en.jpg" width="640" height="1271" alt="Stitchie screen: Custom Stitches and Templates" loading="lazy"><span aria-hidden="true"><span class="pin" style="left:4.9%;top:92.0%">2</span><span class="pin" style="left:91.7%;top:9.6%">4</span></span></div></div>
+<div class="tips"><h3>Tips</h3><ul><li>Swipe left on a custom stitch or template to delete it.</li><li>Each stitch and template shows how many times you have used it.</li><li>Templates unlock for good if you watch an ad, and come with Premium.</li></ul></div>
+</div>
+</section>
+<section id="photos">
+<h2>Photos</h2>
+<div class="card plain">
+<ol class="steps">
+<li>Open a project and find the Photos section. Tap &quot;+&quot; to take a photo or choose one from your library.</li>
+<li>Tap a photo to open it, then pinch to zoom in on details such as a chart or a stitch pattern.</li>
+<li>Mark each photo as &quot;Reference&quot; or &quot;Progress&quot;. Choose &quot;Set as Cover&quot; to show a photo on the project card.</li>
+</ol>
+
+
+<div class="tips"><h3>Tips</h3><ul><li>The free plan has 1 photo per project, and you can watch an ad to add up to 2 more. Premium has no limit.</li><li>Photos are included when you back up to iCloud, and when you export a project if you choose to include them.</li></ul></div>
+</div>
+</section>
+<section id="share">
+<h2>Importing and Exporting</h2>
+<div class="card plain">
+<ol class="steps">
+<li>Tap the share icon at the top of the project page.</li>
+<li>To export, tap &quot;Export Project&quot;. Choose whether to include your tracking progress or only the pattern, and whether to include photos. Then save the file or send it with AirDrop, Messages, or any other app. Export is a Premium feature.</li>
+<li>To import, tap &quot;Import Project&quot; and pick a Stitchie file from the Files app, AirDrop, or another device. You see a preview first.</li>
+<li>Choose how to bring it in: as a new project, overwriting the current project, or merging its charts into the current one.</li>
+</ol>
+
+
+<div class="tips"><h3>Tips</h3><ul><li>Send a pattern-only file to a friend so they start from the first stitch.</li><li>Importing is free.</li></ul></div>
+</div>
+</section>
+<section id="backup">
+<h2>iCloud Backup</h2>
+<div class="card plain">
+<ol class="steps">
+<li>In Settings, turn on &quot;Back Up to iCloud&quot;. Stitchie then backs up your projects, photos, custom stitches, and templates by itself.</li>
+<li>To back up right away, tap &quot;Back Up Now&quot;. The last backup time is shown below.</li>
+<li>On a new iPhone, or after reinstalling Stitchie, sign in to the same iCloud account. Stitchie offers to restore your projects. You can also tap &quot;Restore from iCloud&quot; in Settings.</li>
+</ol>
+
+
+<div class="tips"><h3>Tips</h3><ul><li>A restore adds the projects from iCloud and keeps what is already on your device. If both have the same project, the most recently edited copy is kept.</li><li>You need to be signed in to iCloud, with iCloud Drive turned on for Stitchie.</li><li>&quot;Delete iCloud Backup&quot; removes the backup and turns automatic backup off. Projects on your device are not affected.</li></ul></div>
+</div>
+</section>
+<section id="premium">
+<h2>Free, Ads, and Premium</h2>
+<div class="card plain">
+<ol class="steps">
+<li>The free plan includes tracking, the counter, reminders, the timer, and text import. It has limits on projects, photos, and stitch categories.</li>
+<li>When you reach a limit, you can watch an ad to unlock a little more, such as one more project, one more photo, or a stitch category.</li>
+<li>To remove the limits and the ads, open Settings and get Premium. It is a one-time purchase, not a subscription.</li>
+<li>Bought Premium before, or on another device? Open Settings and tap &quot;Restore Purchase&quot;. Use the same Apple Account.</li>
+<li>Have a promo code? Tap &quot;Enter Promo Code&quot; in Settings.</li>
+</ol>
+
+
+<div class="tips"><h3>Tips</h3><ul><li>The table on the home page shows exactly what each plan includes.</li></ul></div>
+</div>
+</section>
+<section id="settings">
+<h2>Language and Settings</h2>
+<div class="card plain">
+<ol class="steps">
+<li>Stitchie is available in English, 繁體中文, and 日本語. Change it under &quot;Language&quot; in Settings. If your iPhone uses another language, Stitchie starts in English.</li>
+<li>Tap &quot;Replay Hints&quot; in the User Guide to see the first-time tips on each screen again.</li>
+<li>Tap &quot;Rate Stitchie&quot; if you enjoy the app. It helps other knitters and crocheters find it.</li>
+</ol>
+
+
+
 </div>
 </section>
 </div>
