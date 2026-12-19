@@ -91,6 +91,7 @@ p, ul, ol { margin: 0 0 0.9em; }
 .scroll { overflow-x: auto; margin-top: 1.25rem; }
 table { width: 100%; border-collapse: collapse; background: var(--paper); border-radius: 16px; overflow: hidden; }
 th, td { padding: 0.9rem 1rem; text-align: left; vertical-align: top; }
+td { white-space: pre-line; }
 tbody tr { border-top: 1px solid var(--line); }
 tbody th { font-weight: 600; }
 thead th:last-child, td:last-child { color: var(--rose); font-weight: 600; }
